@@ -1,0 +1,34 @@
+fieldset{
+  background-color: yellow;
+    border-radius:40px;
+    box-shadow:3px 4px 8px 9px cyan;
+    animation:myanimation 7s infinite;
+}
+input{
+    background-color: chocolate;
+    border-radius: 700px;
+
+}
+button{
+    background-color:yellow ;
+    border-radius: 0px;
+
+}
+@keyframes myanimation{
+    0%{background-color: orangered;}
+    20%{background-color: gold;}
+    40%{background-color: chartreuse;}
+    60%{background-color: aqua;}
+
+}
+body{
+    font-family: Georgia, Times, "Times New Roman", serif;
+    background-color: black;
+     animation:mylife 7s infinite;
+}
+@keyframes mylife{
+    0%{background-image:url(Henry\ name.jfif );}
+    20%{background-image:url(hy.jpg);}
+    40%{background-image:url(yuu.jpg);}
+    60%{background-:url(harry.jpg);}
+}

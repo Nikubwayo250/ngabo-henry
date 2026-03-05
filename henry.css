@@ -1,0 +1,19 @@
+fieldset{
+    background-color: chartreuse;
+    border-radius:40px;
+    box-shadow:3px 4px 8px 9px;
+}
+input{
+    background-color: chocolate;
+    border-radius: 40px;
+
+}
+button{
+    background-color:yellow ;
+    border-radius: 30px;
+}
+@keyframes myanimation{
+    0%{background-color: blue;}
+    20%{background-color: black;}
+    40%{background-color: aquamarine;}
+}

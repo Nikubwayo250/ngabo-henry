@@ -1,0 +1,56 @@
+body{
+    font-family: Arial, sans-serif ;
+    margin: 0;
+    background-color: #4b640c;
+
+}
+header{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+header h1{
+    font-size: 40px;
+    letter-spacing: 20px;
+
+}
+
+header p{
+    font-style: italic;
+}
+.services{
+    padding: 40px;
+    text-align: center;
+
+}
+.services h2{
+    margin-bottom: 30px;
+    font-size: 30px;
+    color: #333;
+text-align: center;
+}
+.card{
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    margin: 10px;
+    display:inline-block ;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+.card h3{
+    color: #444;
+}
+.card p{
+    font-size: 14px;
+    color: #666;
+}
+ .footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+ }

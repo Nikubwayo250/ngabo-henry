@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: ;
+        }
+        header{
+            background-color: red;
+            color: yellow;
+            padding: 10px;
+        }
+        nav{
+            display: flex;
+            flex-direction: column;
+            background: blue;
+        }
+        nav a{
+            color: white;
+            padding: 10px;
+            border-bottom: 1px solid red;
+        }
+        @media(min-width:1024px){
+            .box{width: 30px;}
+
+        }
+        @media(min-width:1440){
+            body{
+                font-size: 20px;
+            }
+        }
+        @media(min-width:768px){
+            nav{flex-direction: row;
+            justify-content: center;
+        }
+        }
+        nav a{
+            border:none;
+            padding:15px 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="">home</a>
+        <a href="">about</a>
+        <a href="">content</a>
+        <a href="">services</a>
+    </nav>
+</body>
+</html>
